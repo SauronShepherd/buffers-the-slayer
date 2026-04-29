@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+package bench;
+
+message Metrics {
+  double latency_ms = 1;
+  int32 items = 2;
+}
+
+message Event {
+  string event_id = 1;
+  string user_id = 2;
+  string session_id = 3;
+  string event_type = 4;
+  string ts = 5;
+  string device = 6;
+  string country = 7;
+  double amount = 8;
+  Metrics metrics = 9;
+  repeated string tags = 10;
+}
